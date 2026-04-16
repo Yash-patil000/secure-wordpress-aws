@@ -1,0 +1,11 @@
+# Scripts and IDE
+*.sh~
+.vscode/
+
+# Configs
+*.pem
+*.key
+.env
+
+# AWS
+.aws/
